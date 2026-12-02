@@ -1,0 +1,10 @@
+feature,correlation,method,flagged,assessment
+region,0.009026349322613291,Maximum absolute one-hot correlation,False,No threshold flag
+soil_type,0.010014237159988339,Maximum absolute one-hot correlation,False,No threshold flag
+crop,0.006235499137663311,Maximum absolute one-hot correlation,False,No threshold flag
+rainfall_mm,-0.63689211879078,Pearson correlation,False,No threshold flag
+temperature_c,-0.06656261404180232,Pearson correlation,False,No threshold flag
+fertilizer_used,-0.33631076822198563,Pearson correlation,False,No threshold flag
+irrigation_used,-0.26469192127228336,Pearson correlation,False,No threshold flag
+weather_condition,0.0014073761292524376,Maximum absolute one-hot correlation,False,No threshold flag
+days_to_harvest,0.0003939087856117258,Pearson correlation,False,No threshold flag
