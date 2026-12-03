@@ -136,3 +136,52 @@ python src/leakage_check.py
 - Perform feature engineering.
 - Compare different classification algorithms.
 - Evaluate generalization on new agricultural data.
+
+
+## Week 2 – Model Comparison
+
+### Objective
+Compare five machine learning algorithms for
+low-yield risk prediction using Stratified
+5-Fold Cross-Validation.
+
+### Models Evaluated
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+4. Gradient Boosting
+5. Support Vector Machine (SVM)
+
+### Evaluation Metrics
+- Accuracy
+- Precision
+- Recall
+- F1-score
+
+### Cross-Validation
+Stratified 5-Fold Cross-Validation was applied
+to the Week 1 training dataset.
+
+The same Week 1 train-test split was retained.
+The test set was not used during model selection.
+
+### Results
+See:
+results/model_comparison.csv
+
+### Selected Project Model
+Selected Model: [Your model name]
+
+### Justification
+Recall was considered particularly important
+because missing a field at risk of low yield
+could result in financial losses for AgriPak Farms.
+
+The selected model was evaluated using
+cross-validation and independent test-set
+performance.
+
+### Conclusion
+The model comparison helped identify a
+suitable machine learning model for
+low-yield risk prediction.
